@@ -31,15 +31,19 @@ public class Main {
         };
 
         String eDivisivel;
-        if (numeros[0] % numeros[1] == 0 && numeros[0] % numeros[2] == 0) {
-            eDivisivel = "O número X é divisível por Y e por Z";
-        } else if (numeros[0] % numeros[1] == 0) {
-            eDivisivel = "O número X é divisível apenas por Y";
-        } else if (numeros[0] % numeros[2] == 0) {
-            eDivisivel = "O número X é divisível apenas por Z";
+        if (numeros[1] != 0 && numeros[2] != 0) {
+            if (numeros[0] % numeros[1] == 0 && numeros[0] % numeros[2] == 0) {
+                eDivisivel = "O número X é divisível por Y e por Z";
+            } else if (numeros[0] % numeros[1] == 0) {
+                eDivisivel = "O número X é divisível apenas por Y";
+            } else if (numeros[0] % numeros[2] == 0) {
+                eDivisivel = "O número X é divisível apenas por Z";
+            } else {
+                eDivisivel = "O número X não é divisível nem por Y e nem por Z";
+            }
         } else {
-            eDivisivel = "O número X não é divisível nem por Y e nem por Z";
-        }
+            eDivisivel = "Não é possível fazer divisões por 0";
+        };
 
         System.out.println("O maior número digitado foi " + maior + " e o menor foi " + menor);
         System.out.println(estaNoIntervalo);
